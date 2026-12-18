@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Skills and agents for using scikit-plots in any project: one per public module, generated from the package's own __all__ and docstrings.",
-    "version": "0.5.0-0.dev.0.20261218101526+gbf315ad"
+    "version": "0.5.0-0.dev.0.20261218110650+ge6c86bc"
   },
   "plugins": [
     {
